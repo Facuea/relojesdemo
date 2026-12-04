@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T18:45:23.356Z",
+  "title": "Design System: ORO — Fine Timepieces",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "neutral",
+        "displayName": "Dial Ink",
+        "canonical": "#0b0b0c",
+        "tonalRamp": [
+          "oklch(15% 0.002 285)",
+          "oklch(26% 0.003 285)",
+          "oklch(37% 0.004 285)",
+          "oklch(48% 0.004 285)",
+          "oklch(60% 0.004 285)",
+          "oklch(72% 0.003 285)",
+          "oklch(84% 0.002 285)",
+          "oklch(95% 0.001 285)"
+        ]
+      },
+      "graphite": {
+        "role": "neutral",
+        "displayName": "Case-Back Graphite",
+        "canonical": "#17171a",
+        "tonalRamp": [
+          "oklch(15% 0.003 285)",
+          "oklch(26% 0.004 285)",
+          "oklch(37% 0.005 285)",
+          "oklch(48% 0.006 285)",
+          "oklch(60% 0.006 285)",
+          "oklch(72% 0.005 285)",
+          "oklch(84% 0.004 285)",
+          "oklch(95% 0.002 285)"
+        ]
+      },
+      "ash": {
+        "role": "neutral",
+        "displayName": "Steel Ash",
+        "canonical": "#a9a8a4",
+        "tonalRamp": [
+          "oklch(15% 0.004 95)",
+          "oklch(26% 0.005 95)",
+          "oklch(37% 0.006 95)",
+          "oklch(48% 0.007 95)",
+          "oklch(60% 0.007 95)",
+          "oklch(72% 0.006 95)",
+          "oklch(84% 0.004 95)",
+          "oklch(95% 0.002 95)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Manual Paper",
+        "canonical": "#f4f4f2",
+        "tonalRamp": [
+          "oklch(15% 0.002 100)",
+          "oklch(26% 0.003 100)",
+          "oklch(37% 0.004 100)",
+          "oklch(48% 0.004 100)",
+          "oklch(60% 0.004 100)",
+          "oklch(72% 0.003 100)",
+          "oklch(84% 0.002 100)",
+          "oklch(95% 0.001 100)"
+        ]
+      },
+      "gold": {
+        "role": "primary",
+        "displayName": "Case Gold",
+        "canonical": "#c8a45a",
+        "tonalRamp": [
+          "oklch(15% 0.050 84)",
+          "oklch(26% 0.070 84)",
+          "oklch(37% 0.090 84)",
+          "oklch(48% 0.100 84)",
+          "oklch(60% 0.100 84)",
+          "oklch(72% 0.085 84)",
+          "oklch(84% 0.060 84)",
+          "oklch(95% 0.030 84)"
+        ]
+      },
+      "bronze": {
+        "role": "secondary",
+        "displayName": "Aged Bronze",
+        "canonical": "#7d6227",
+        "tonalRamp": [
+          "oklch(15% 0.043 82)",
+          "oklch(26% 0.059 82)",
+          "oklch(37% 0.077 82)",
+          "oklch(48% 0.085 82)",
+          "oklch(60% 0.085 82)",
+          "oklch(72% 0.072 82)",
+          "oklch(84% 0.051 82)",
+          "oklch(95% 0.026 82)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero statement."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Names of collections, steps and watches."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Buttons and field labels."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "seat",
+        "value": "0.9s cubic-bezier(.16,1,.3,1), from translateY(-28px) opacity .4",
+        "purpose": "Content seating into place; motion-safe only."
+      },
+      {
+        "name": "control",
+        "value": "300ms color transition",
+        "purpose": "Button states."
+      },
+      {
+        "name": "assembly",
+        "value": "700ms ease-out",
+        "purpose": "Exploded-view pieces and card photo zoom."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Gold Button",
+      "kind": "button",
+      "refersTo": "button-gold",
+      "description": "Primary action.",
+      "html": "<button class=\"ds-gold\">Ver el catálogo</button>",
+      "css": ".ds-gold{font-family:Archivo,sans-serif;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:48px;padding:0 24px;border:1px solid;border-radius:6px;font-size:14px;font-weight:600;cursor:pointer;transition:background-color .3s,color .3s,border-color .3s;background:#c8a45a;border-color:#c8a45a;color:#0b0b0c}.ds-gold:hover{background:#f4f4f2;border-color:#f4f4f2}.ds-gold:focus-visible{outline:2px solid #c8a45a;outline-offset:4px}"
+    },
+    {
+      "name": "Line Button",
+      "kind": "button",
+      "refersTo": "button-line",
+      "description": "Secondary action on either ground.",
+      "html": "<button class=\"ds-line\">Cómo se arma</button>",
+      "css": ".ds-line{font-family:Archivo,sans-serif;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:48px;padding:0 24px;border:1px solid;border-radius:6px;font-size:14px;font-weight:600;cursor:pointer;transition:background-color .3s,color .3s,border-color .3s;background:#0b0b0c;color:#f4f4f2;border-color:currentColor}.ds-line:hover{background:#c8a45a;border-color:#c8a45a;color:#0b0b0c}.ds-line:focus-visible{outline:2px solid #c8a45a;outline-offset:4px}"
+    },
+    {
+      "name": "Ink Button",
+      "kind": "button",
+      "refersTo": "button-ink",
+      "description": "Primary action on paper.",
+      "html": "<button class=\"ds-ink\">Siguiente pieza</button>",
+      "css": ".ds-ink{font-family:Archivo,sans-serif;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:48px;padding:0 24px;border:1px solid;border-radius:6px;font-size:14px;font-weight:600;cursor:pointer;transition:background-color .3s,color .3s,border-color .3s;background:#0b0b0c;border-color:#0b0b0c;color:#f4f4f2}.ds-ink:hover{background:#c8a45a;border-color:#c8a45a;color:#0b0b0c}.ds-ink:focus-visible{outline:2px solid #7d6227;outline-offset:4px}"
+    },
+    {
+      "name": "Filter Chips",
+      "kind": "chip",
+      "refersTo": "filter-chip",
+      "description": "Filter toggles with counts; dashed when empty.",
+      "html": "<div class=\"ds-chips\"><button aria-pressed=\"true\">Todo 9</button><button aria-pressed=\"false\">Acero 3</button><button disabled>Titanio 0</button></div>",
+      "css": ".ds-chips{display:flex;gap:8px;background:#f4f4f2;padding:8px}.ds-chips button{font-family:Archivo,sans-serif;min-height:44px;padding:0 16px;border-radius:6px;border:1px solid rgba(11,11,12,.3);background:#f4f4f2;color:#0b0b0c;font-size:14px;cursor:pointer}.ds-chips button:hover{border-color:#0b0b0c}.ds-chips button[aria-pressed=true]{background:#0b0b0c;color:#f4f4f2;border-color:#0b0b0c}.ds-chips button:disabled{border-style:dashed;opacity:.4}.ds-chips button:focus-visible{outline:2px solid #7d6227;outline-offset:4px}"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Labelled transparent field.",
+      "html": "<label class=\"ds-field\">Nombre<input></label>",
+      "css": ".ds-field{font-family:Archivo,sans-serif;display:block;font-size:14px;font-weight:600;background:#f4f4f2;color:#0b0b0c;padding:8px}.ds-field input{display:block;width:100%;margin-top:4px;padding:12px 16px;border:1px solid currentColor;border-radius:6px;background:transparent;font-size:16px;color:inherit}.ds-field input:focus-visible{outline:2px solid #7d6227;outline-offset:4px}"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": null,
+      "description": "Fixed ink bar with wordmark and links.",
+      "html": "<nav class=\"ds-nav\"><b>ORO</b><a href=\"#\">Colecciones</a><a href=\"#\">Relojes</a></nav>",
+      "css": ".ds-nav{font-family:Archivo,sans-serif;display:flex;align-items:center;gap:32px;height:64px;padding:0 20px;background:#0b0b0c;border-bottom:1px solid rgba(244,244,242,.15);font-size:14px}.ds-nav b{font-stretch:125%;font-size:24px;font-weight:800;letter-spacing:.12em;color:#c8a45a;margin-right:auto}.ds-nav a{color:#f4f4f2;text-decoration:none}.ds-nav a:hover{color:#c8a45a}.ds-nav a:focus-visible{outline:2px solid #c8a45a;outline-offset:4px}"
+    },
+    {
+      "name": "Part Call-out",
+      "kind": "custom",
+      "refersTo": "part-callout",
+      "description": "40px part icon, then quantity over name.",
+      "html": "<div class=\"ds-part\"><svg viewBox=\"0 0 48 48\" width=\"40\" height=\"40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" aria-hidden=\"true\"><path d=\"M24 3v6\" transform=\"rotate(0 24 24)\"/><path d=\"M24 3v6\" transform=\"rotate(36 24 24)\"/><path d=\"M24 3v6\" transform=\"rotate(72 24 24)\"/><path d=\"M24 3v6\" transform=\"rotate(108 24 24)\"/><path d=\"M24 3v6\" transform=\"rotate(144 24 24)\"/><path d=\"M24 3v6\" transform=\"rotate(180 24 24)\"/><path d=\"M24 3v6\" transform=\"rotate(216 24 24)\"/><path d=\"M24 3v6\" transform=\"rotate(252 24 24)\"/><path d=\"M24 3v6\" transform=\"rotate(288 24 24)\"/><path d=\"M24 3v6\" transform=\"rotate(324 24 24)\"/><circle cx=\"24\" cy=\"24\" r=\"15\"/><circle cx=\"24\" cy=\"24\" r=\"4\"/><path d=\"M24 9v11M24 28v11M9 24h11M28 24h11\"/></svg><span><b>26×</b><small>rubíes en el OR-220</small></span></div>",
+      "css": ".ds-part{font-family:Archivo,sans-serif;display:flex;align-items:center;gap:12px;padding:12px;border:1px solid rgba(244,244,242,.3);border-radius:6px;background:#0b0b0c;color:#f4f4f2}.ds-part svg{flex-shrink:0}.ds-part span{display:flex;flex-direction:column;min-width:0}.ds-part b{font-stretch:125%;font-size:20px;font-weight:700;line-height:1.25;font-variant-numeric:tabular-nums}.ds-part small{font-size:14px;line-height:1.375;opacity:.8}"
+    },
+    {
+      "name": "Watch Card",
+      "kind": "card",
+      "refersTo": "watch-card",
+      "description": "Catalog entry linking to the sheet.",
+      "html": "<a href=\"#\" class=\"ds-card\"><div></div><section><b>Meridiano 38</b><small>38 mm · OR-110 manual</small><strong>18.400 €</strong></section></a>",
+      "css": ".ds-card{font-family:Archivo,sans-serif;display:block;width:260px;overflow:hidden;border:2px solid rgba(11,11,12,.8);border-radius:8px;background:#f4f4f2;color:#0b0b0c;text-decoration:none;transition:border-color .3s}.ds-card:hover{border-color:#7d6227}.ds-card div{aspect-ratio:4/5;background:#17171a}.ds-card section{display:grid;gap:4px;padding:20px}.ds-card b{font-stretch:125%;font-size:20px;font-weight:600}.ds-card strong{font-stretch:125%;font-size:24px;padding-top:16px}.ds-card:focus-visible{outline:2px solid #7d6227;outline-offset:4px}"
+    },
+    {
+      "name": "Unit Boxes",
+      "kind": "custom",
+      "refersTo": null,
+      "description": "One box per limited unit: solid allocated, dashed available.",
+      "html": "<div class=\"ds-units\" aria-label=\"2 de 5 disponibles\"><i></i><i></i><i></i><i class=\"free\"></i><i class=\"free\"></i></div>",
+      "css": ".ds-units{display:flex;gap:6px;padding:12px;background:#17171a}.ds-units i{width:14px;height:14px;box-sizing:border-box;border-radius:2px;border:1px solid rgba(169,168,164,.4);background:rgba(169,168,164,.3)}.ds-units i.free{border:1px dashed #c8a45a;background:rgba(200,164,90,.2)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Assembly Manual",
+    "overview": "The grammar of a brick build-instruction booklet, translated into a luxury palette of ink, gold, white and dark gray. A module grid sits behind the page, parts are boxed with their counts, steps carry big numerals, gold marks the piece being added, and a dashed outline marks what is pending or absent.\n\nThe system is precise and flat. Hierarchy comes from keyline frames, expanded type and the alternation of ink and paper fields. Macro photography carries the luxury; the interface recedes around it. It rejects the centred-watch, black-and-gold serif page.",
+    "keyCharacteristics": [
+      "48px module grid drawn as hairlines on ink or paper.",
+      "Keyline-framed boxes with small radii and no shadows.",
+      "One family, Archivo, expanded to 125% for display.",
+      "Solid means present; dashed means pending, available or absent.",
+      "Parts are shown with a drawn icon, a quantity and a name."
+    ],
+    "rules": [
+      {
+        "name": "The New Part Rule",
+        "body": "In a diagram, gold is the piece being added; placed pieces are paper and pending pieces are dashed outlines.",
+        "section": "colors"
+      },
+      {
+        "name": "The Bronze On Paper Rule",
+        "body": "On light ground, gold may fill a control behind ink text; thin gold lines and gold text switch to bronze.",
+        "section": "colors"
+      },
+      {
+        "name": "The Expanded Means Object Rule",
+        "body": "Width 125% is for headings, names, quantities, prices and numerals, never for running text or controls' labels.",
+        "section": "typography"
+      },
+      {
+        "name": "The Aligned Figures Rule",
+        "body": "Prices, counts and specifications use tabular numerals where they change or stack.",
+        "section": "typography"
+      },
+      {
+        "name": "The Keyline Rule",
+        "body": "A surface is separated by a border or a tone change, never by a shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do frame information in keyline boxes on the module grid.",
+      "Do use dashed outlines for pending, available, empty or disabled states, and pair them with text.",
+      "Do switch to bronze for focus and thin accents on paper.",
+      "Do alternate full ink and full paper sections.",
+      "Do let large photography lead and keep controls square and quiet."
+    ],
+    "donts": [
+      "Don't add drop shadows or glows.",
+      "Don't use a serif or a second type family.",
+      "Don't set gold text or hairlines on paper.",
+      "Don't use dashed borders as decoration.",
+      "Don't round controls into pills or circles.",
+      "Don't fall back to a centred watch on black with gold serif type."
+    ]
+  }
+}
